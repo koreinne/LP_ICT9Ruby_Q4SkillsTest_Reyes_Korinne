@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drill 2</title>
+
+    
+    <style>
+        body{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background-color: #ffedf1;
+            padding: 20px;
+            color: #895560;
+            text-align: center;
+        }
+
+        .box{
+            background-color: white;
+            width: 400px;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0, 0, 0,0.1);
+        }
+
+        button{
+            padding: 10px 15px;
+            background-color: #fddde4;
+            border: none;
+            align-self: center;
+            border-radius: 5px;
+            cursor: pointer;
+            color: #895560;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        p{
+            margin: 5px 0;
+        }
+
+        .logo{
+            width: 100px;
+            height: auto;
+        }
+        .sub-text{
+            font-size: small;
+        }
+</style>
+
+<body>
+    <div class="box">
+        <img class="logo" img src="logo.png">
+        <h2> Login Page </h2>
+        <p>Username</p>
+        <input type="text" id="Username" placeholder="enter . . . ♡">
+        <br> <br>
+        <p>Password</p>
+        <input type="text" id="Username" placeholder="enter . . . ♡">
+        <br> <br>
+
+          <div class="options">
+            <label><input type="checkbox"> Stay logged in</label>
+            <p class="sub-text">Your session will stay active on this device.</p>
+        </div>
+        <br> 
+
+        <div class="button-row">
+            <button onclick="handleLogin()" class="btn-login">Login</button>
+            <button class="btn-cancel">Cancel</button>
+        </div>
+
+        <a href="#" class="forgot-link">forgot username / password ?</a>
+        <p id="message" class="sub-text" style="color: pink; font-size: 12px; margin-top: 10px;"></p>
+
+    <script>
+        let attempts = 0;
+
+        function handleLogin() {
+            const user = document.getElementById('username').value;
+            const pass = document.getElementById('password').value;
+            const msg = document.getElementById('message');
+
+            if (attempts >= 3) {
+                msg.innerText = "account locked: too many failed attempts.";
+                return;
+            }
+
+            if (user === "koreiandr" && pass === "Naiad4Lifers") {
+                // Success: Redirect to dashboard
+                window.location.href = "dashboard.html";
+            } else {
+                attempts++;
+                if (attempts >= 3) {
+                    msg.innerText = "too many attempts! access denied.";
+                } else {
+                    msg.innerText = Invalid credentials. ${3 - attempts} attempts remaining.;
+                }
+            }
+        }
+    </script>
+</body>
+</html>
+    </div>
+</body>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>notebook !</title>
+<style>
+    body{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background-color: #ffedf1;
+            padding: 20px;
+            color: #895560;
+            text-align: center;
+        }
+
+        .box{
+            background-color: white;
+            width: 500px;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0, 0, 0,0.1);
+        }
+
+        button{
+            padding: 10px 15px;
+            background-color: #fddde4;
+            border: none;
+            align-self: center;
+            border-radius: 5px;
+            cursor: pointer;
+            color: #895560;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        p{
+            margin: 5px 0;
+        }
+
+        .logo{
+            width: 100px;
+            height: auto;
+        }
+        .sub-text{
+            font-size: small;
+        }
+
+        .dashboard-body {
+            display: flex; 
+            background-color: #f3bec9; height: 100vh;
+            }
+        
+        .sidebar { 
+            width: 200px; 
+            background: #fbc1cf; 
+            color: #ffedf1; 
+            padding: 20px; 
+        }
+
+        .sidebar-logo{ 
+            font-size: 30px; 
+            margin-bottom: 30px; 
+            text-align: center; 
+        }
+
+        .sidebar ul {
+            list-style: none; 
+        }
+        .sidebar li {
+            padding: 15px 10px; 
+            font-size: 14px; 
+            opacity: 0.7; }
+            
+        .sidebar li.active {
+            opacity: 1; 
+            border-left: 3px 
+            solid #ffedf1; 
+        }
+
+        .content { 
+            flex-grow: 1; 
+            padding: 40px; 
+        }
+        
+        .grid { 
+            display: grid; 
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 20px; 
+            margin-top: 20px; 
+        }
+
+        .subject-card {
+            background: white; padding: 20px; border-radius: 15px;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.05); position: relative;
+        }   
+
+        .badge { 
+            background: hotpink; 
+            color: white; 
+            padding: 5px 15px; 
+            border-radius: 5px; 
+            font-weight: bold; 
+        }
+
+        .progress-bar { 
+            height: 5px; 
+            background: #f7d4dc; 
+            margin-top: 15px; 
+            border-radius: 5px; 
+        }
+
+        
+</style>
+
+<body>
+     <nav class="sidebar">
+        <div class="sidebar-logo">🦢</div>
+        <ul>
+            <li>Dashboard</li>
+            <li class="active">virtual notebooks</li>
+            <li>Tasks</li>
+            <li>Profile</li>
+            <li onclick="location.href='index.html'" style="cursor:pointer; color: hotpink;">Logout</li>
+        </ul>
+    </nav>
+
+     <main class="content">
+        <header>
+            <span class="badge">notebooks</span>
+        </header>
+
+        <div class="grid">
+            <div class="subject-card">
+                <h3>Filipino</h3>
+                <p>9 - Ruby <br>2025 - 2026</p>
+                <small>Ms. Acosta</small>
+                <div class="progress-bar"></div>
+            </div>
+            <div class="subject-card">
+                <h3>English</h3>
+                <p>9 - Ruby <br> 2025 - 2026</p>
+                <small>Ms. Simbajon</small>
+                <div class="progress-bar"></div>
+            </div>
+            <div class="subject-card">
+                <h3>Math</h3>
+                <p>9 - Ruby <br> 2025 - 2026</p>
+                <small>Ms. Castro</small>
+                <div class="progress-bar"></div>
+            </div>
+            <div class="subject-card">
+                <h3>Science</h3>
+                <p>9 - Ruby <br> 2025 - 2026</p>
+                <small>Ms. Aquillino</small>
+                <div class="progress-bar"></div>
+            </div>
+            <div class="subject-card">
+                <h3>Social Studies</h3>
+                <p>9 - Ruby <br> 2025 - 2026</p>
+                <small>Ms. Mendoza </small>
+                <div class="progress-bar"></div>
+            </div>
+            <div class="subject-card">
+                <h3>Values Education</h3>
+                <p>9 - Ruby <br> 2025 - 2026</p>
+                <small>Ms. Solidum</small>
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
+</body>
